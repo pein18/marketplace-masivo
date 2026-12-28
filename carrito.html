@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carrito - Marketplace Masivo</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">Marketplace<span>Masivo</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="carrito.html">Carrito <span class="contador-carrito">0</span></a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="carrito-container">
+    <div class="carrito-header">
+      <h1>Tu carrito de compras</h1>
+      <button class="btn-vaciar" onclick="carrito = []; guardarCarrito(); renderizarCarrito();">Vaciar carrito</button>
+    </div>
+
+    <div class="carrito-items" id="items-carrito"></div>
+
+    <div class="carrito-resumen">
+      <div>
+        <div class="total-texto">Total:</div>
+        <div class="total-valor" id="total-carrito">$0.00</div>
+      </div>
+      <a href="checkout.html" class="btn-checkout">Ir al pago</a>
+    </div>
+  </section>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marketplace Masivo - Tienda Online Multi-Vendedor</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">Marketplace<span>Masivo</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="carrito.html">Carrito <span class="contador-carrito">0</span></a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <h1>El marketplace con los mejores vendedores</h1>
+    <p>Más de 100 productos de 6 sectores. Compra directamente a los vendedores y recibe todo en un solo pedido.</p>
+    <a href="categoria.html" class="btn-primary">Explorar productos</a>
+  </section>
+
+  <section class="secciones">
+    <h2>Nuestros sectores</h2>
+    <div class="sector-grid" id="sectores-grid"></div>
+  </section>
+
+  <section class="secciones">
+    <h2>Tiendas destacadas</h2>
+    <div class="vendedores-grid" id="vendedores-destacados"></div>
+  </section>
+
+  <section>
+    <div class="categoria-header">
+      <h2>Productos más vendidos</h2>
+    </div>
+    <div class="productos-grid" id="productos-destacados"></div>
+  </section>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
