@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Producto - Marketplace Masivo</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">Marketplace<span>Masivo</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="carrito.html">Carrito <span class="contador-carrito">0</span></a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="detalle-container">
+    <div class="detalle-imagen">
+      <img id="producto-imagen" alt="Producto">
+    </div>
+    <div class="detalle-info">
+      <div class="detalle-meta">
+        <span id="producto-vendedor"></span>
+        <span id="producto-sku"></span>
+      </div>
+      <h1 id="producto-nombre">Producto</h1>
+      <div class="detalle-precio" id="producto-precio">$0</div>
+      <p class="detalle-descripcion" id="producto-descripcion"></p>
+      <div id="producto-stock"></div>
+      <button id="btn-agregar-detalle" class="btn-agregar-detalle">Agregar al carrito</button>
+    </div>
+  </section>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

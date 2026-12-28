@@ -1,0 +1,32 @@
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# Editores y IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Dependencias (por si se añade Node.js en el futuro)
+node_modules/
+package-lock.json
+yarn.lock
+npm-debug.log*
+
+# Variables de entorno y logs
+.env
+.env.local
+*.log
+
+# Caché
+.cache/
+__pycache__/
+*.pyc
+
+# Archivos temporales
+*.tmp
+*.bak
