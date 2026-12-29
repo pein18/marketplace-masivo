@@ -38,6 +38,10 @@ if ($LASTEXITCODE -ne 0) {
     Write-Host "No hay cambios nuevos para commitear." -ForegroundColor Yellow
 }
 
+# Configurar pull para no rebase (evita conflictos de ramas divergentes)
+Write-Host "`nConfigurando pull..." -ForegroundColor Gray
+git config pull.rebase false
+
 # git pull primero para evitar rechazos
 Write-Host "`nDescargando cambios remotos..." -ForegroundColor Gray
 git pull origin main --allow-unrelated-histories
