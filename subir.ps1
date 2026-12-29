@@ -38,6 +38,15 @@ if ($LASTEXITCODE -ne 0) {
     Write-Host "No hay cambios nuevos para commitear." -ForegroundColor Yellow
 }
 
+# git pull primero para evitar rechazos
+Write-Host "`nDescargando cambios remotos..." -ForegroundColor Gray
+git pull origin main --allow-unrelated-histories
+if ($LASTEXITCODE -ne 0) {
+    Write-Host "Error en 'git pull'. Resuelve conflictos si los hay." -ForegroundColor Red
+    pause
+    exit 1
+}
+
 # git push origin main
 Write-Host "`nSubiendo a GitHub..." -ForegroundColor Gray
 git push origin main
